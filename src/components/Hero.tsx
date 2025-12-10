@@ -2,34 +2,34 @@ import { ArrowRight, Download } from 'lucide-react';
 
 export default function Hero() {
   return (
-    <section className="relative min-h-screen flex items-center justify-center overflow-hidden bg-gradient-to-br from-[#0066FF] via-[#0080FF] to-[#00C2FF]">
+    <section className="relative md:min-h-screen flex items-center justify-center overflow-hidden bg-gradient-to-br from-[#0066FF] via-[#0080FF] to-[#00C2FF]">
       <div className="absolute inset-0 opacity-10">
         <div className="absolute top-20 left-10 w-72 h-72 bg-white rounded-full blur-3xl animate-pulse"></div>
         <div className="absolute bottom-20 right-10 w-96 h-96 bg-[#00C2FF] rounded-full blur-3xl animate-pulse delay-1000"></div>
       </div>
 
-      <div className="container mx-auto px-6 py-20 relative z-10">
-        <div className="grid lg:grid-cols-2 gap-12 items-center">
+      <div className="container mx-auto px-6 py-12 md:py-20 relative z-10">
+        <div className="grid lg:grid-cols-2 gap-8 lg:gap-12 items-center">
           <div className="text-white space-y-8 animate-fade-in">
             <div className="inline-block px-4 py-2 bg-white/20 backdrop-blur-sm rounded-full text-sm font-medium mb-4">
               Trusted by 10M+ users
             </div>
 
-            <h1 className="text-5xl lg:text-7xl font-bold leading-tight">
+            <h1 className="text-3xl sm:text-4xl md:text-5xl lg:text-7xl font-bold leading-tight">
               A Smarter, Faster Way to Pay
             </h1>
 
-            <p className="text-xl lg:text-2xl text-blue-50 leading-relaxed">
+            <p className="text-base sm:text-lg lg:text-2xl text-blue-50 leading-relaxed">
               Digital payments, recharges, money transfers, and secure wallet services — redesigned for the modern user.
             </p>
 
-            <div className="flex flex-col sm:flex-row gap-4 pt-4">
-              <button className="group px-8 py-4 bg-white text-[#0066FF] rounded-xl font-semibold text-lg hover:bg-blue-50 transition-all duration-300 flex items-center justify-center gap-2 shadow-2xl hover:shadow-3xl hover:scale-105">
+            <div className="hidden sm:flex flex-col sm:flex-row gap-4 pt-4">
+              <button className="group w-full sm:w-auto px-6 sm:px-8 py-4 bg-white text-[#0066FF] rounded-xl font-semibold text-lg hover:bg-blue-50 transition-all duration-300 flex items-center justify-center gap-2 shadow-2xl hover:shadow-3xl hover:scale-105">
                 Get Started
                 <ArrowRight className="w-5 h-5 group-hover:translate-x-1 transition-transform" />
               </button>
 
-              <button className="group px-8 py-4 bg-white/10 backdrop-blur-md text-white rounded-xl font-semibold text-lg hover:bg-white/20 transition-all duration-300 flex items-center justify-center gap-2 border-2 border-white/30 hover:scale-105">
+              <button className="group w-full sm:w-auto px-6 sm:px-8 py-4 bg-white/10 backdrop-blur-md text-white rounded-xl font-semibold text-lg hover:bg-white/20 transition-all duration-300 flex items-center justify-center gap-2 border-2 border-white/30 hover:scale-105">
                 <Download className="w-5 h-5" />
                 Download App
               </button>
@@ -42,7 +42,7 @@ export default function Hero() {
                 <div className="flex items-center justify-between">
                   <div>
                     <p className="text-gray-600 text-sm font-medium">Wallet Balance</p>
-                    <p className="text-3xl font-bold text-gray-900 mt-1">₹25,450.00</p>
+                    <p className="text-2xl md:text-3xl font-bold text-gray-900 mt-1">₹25,450.00</p>
                   </div>
                   <div className="w-16 h-16 bg-gradient-to-br from-[#0066FF] to-[#00C2FF] rounded-2xl flex items-center justify-center">
                     <svg className="w-8 h-8 text-white" fill="none" viewBox="0 0 24 24" stroke="currentColor">
@@ -88,6 +88,19 @@ export default function Hero() {
                 </div>
               </div>
             </div>
+          </div>
+
+          {/* Mobile CTAs placed below the wallet card */}
+          <div className="flex sm:hidden flex-col gap-4 mt-6">
+            <button className="group w-full px-6 py-4 bg-white text-[#0066FF] rounded-xl font-semibold text-lg hover:bg-blue-50 transition-all duration-300 flex items-center justify-center gap-2 shadow-2xl hover:shadow-3xl hover:scale-105">
+              Get Started
+              <ArrowRight className="w-5 h-5 group-hover:translate-x-1 transition-transform" />
+            </button>
+
+            <button className="group w-full px-6 py-4 bg-white/10 backdrop-blur-md text-white rounded-xl font-semibold text-lg hover:bg-white/20 transition-all duration-300 flex items-center justify-center gap-2 border-2 border-white/30 hover:scale-105">
+              <Download className="w-5 h-5" />
+              Download App
+            </button>
           </div>
         </div>
       </div>
